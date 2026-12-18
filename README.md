@@ -6,13 +6,17 @@
 
 > 카드 혜택과 결제 내역은 모두 가상 데이터입니다. 실제 카드사·결제망과는 연결되어 있지 않습니다.
 
-## 배포 주소
+## 시연
 
-| 무엇 | 주소 |
-|---|---|
-| 웹앱 (아이폰 사파리에서 '홈 화면에 추가'하면 앱처럼 열림) | https://main.d2u8rbbfuwjf2g.amplifyapp.com |
-| 백엔드 API | https://paymate.duckdns.org |
-| 가상 POS (가맹점 단말 역할) | https://paymate.duckdns.org/pos |
+> 발표 기간(2026년 11월)에는 AWS에 배포해 운영했고, 지금은 서버를 내렸습니다. 직접 실행하려면 아래 [로컬에서 실행하기](#로컬에서-실행하기)를 따라 주세요.
+
+[![시연 영상 (84초)](docs/media/시연영상_첫화면.png)](docs/media/PayMate_시연영상.mp4)
+
+**[▶ 시연 영상 보기 (84초, mp4)](docs/media/PayMate_시연영상.mp4)** — 앱을 쓰는 흐름을 10단계로 보여 줍니다
+
+### 주요 화면
+
+![앱 주요 화면](docs/media/앱_주요화면.jpg)
 
 ## 주요 기능
 
@@ -31,7 +35,7 @@
 
 ```
 앱 (Expo · React Native)
-  웹: AWS Amplify / 휴대폰: Expo Go
+  웹: AWS Amplify / 휴대폰: Expo Go   (발표 기간 배포 구성, 지금은 내림)
         │  HTTPS, JWT
         ▼
 Caddy (HTTPS 인증서)  ──  EC2 (Ubuntu 24.04, t3.small), Docker Compose
@@ -58,7 +62,7 @@ PostgreSQL (AWS RDS)
 | 백엔드 | Java 21, Spring Boot 4, Spring Security(JWT), JPA, Web Push |
 | AI 서버 | Python 3.13, FastAPI, LightGBM, OpenAI API (함수 호출) |
 | DB | PostgreSQL (로컬은 Docker, 배포는 AWS RDS) |
-| 배포 | AWS EC2, RDS, Amplify, Docker Compose, Caddy |
+| 배포 (발표 기간, 지금은 내림) | AWS EC2, RDS, Amplify, Docker Compose, Caddy |
 
 ## 폴더 구성
 
@@ -199,5 +203,5 @@ cd frontend && node --test utils/__tests__/*.mjs   # 앱 로직
 
 | 브랜치 | 내용 |
 |---|---|
-| `main` | 최종본. 배포(Amplify)도 이 브랜치 기준입니다 |
+| `main` | 최종본. 발표 기간 배포(Amplify)도 이 브랜치 기준이었습니다 |
 | `ai`, `back`, `front` | 파트별로 작업하던 브랜치 |

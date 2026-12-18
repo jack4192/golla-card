@@ -3,7 +3,7 @@
 앱이 부르는 API 서버입니다. 회원·카드·일정·결제·알림을 DB에 저장하고, 카드 배치·추천·챗봇은 AI 서버(`solpay-ai`)에 넘겨 결과를 돌려줍니다.
 
 - Java 21, Spring Boot 4, Spring Security(JWT), Spring Data JPA, PostgreSQL
-- 배포: EC2의 Docker 컨테이너, 앞단 Caddy가 HTTPS를 붙입니다 (https://paymate.duckdns.org)
+- 배포: EC2의 Docker 컨테이너, 앞단 Caddy가 HTTPS를 붙였습니다 (발표 기간에만 운영, 지금은 내림)
 
 ## 패키지 구성
 

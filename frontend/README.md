@@ -31,10 +31,12 @@ EXPO_PUBLIC_API_URL=http://localhost:8080 npx expo start --go
 
 ## 웹 배포 (AWS Amplify)
 
-`main` 브랜치에 올리면 Amplify가 자동으로 빌드해 배포합니다.
+> 발표 기간(2026년 11월)에 쓴 배포 방법입니다. 지금은 Amplify 앱과 서버를 내렸습니다.
+
+`main` 브랜치에 올리면 Amplify가 자동으로 빌드해 배포했습니다.
 
 - 빌드 결과는 `npx expo export --platform web` 으로 만든 `dist/` 입니다. Amplify 정적 호스팅에서 `_expo` 경로의 JS 를 못 찾을 때는 `node scripts/prepare-amplify.js` 로 경로를 고칩니다.
-- 서버 주소는 Amplify 환경 변수 `EXPO_PUBLIC_API_URL=https://paymate.duckdns.org` 로 넣습니다. 빌드할 때 앱에 들어가는 값이라 바꾸면 다시 빌드해야 합니다.
+- 서버 주소는 Amplify 환경 변수 `EXPO_PUBLIC_API_URL=<백엔드 주소>` 로 넣습니다. 빌드할 때 앱에 들어가는 값이라 바꾸면 다시 빌드해야 합니다.
 - 아이폰 사파리에서 배포 주소를 열고 공유 → **홈 화면에 추가**를 누르면 주소창 없는 앱처럼 열립니다. 아이콘과 전체 화면 설정은 `public/` (index.html, manifest.json)에 있습니다.
 - 아침 알림(웹 푸시)은 홈 화면에 추가한 앱에서 받을 수 있습니다 (`public/sw.js`).
 - 개발용 '화면 미리보기' 메뉴는 배포 웹에 나오지 않습니다. 필요하면 빌드할 때 `EXPO_PUBLIC_DEV_MENU=on` 을 넣습니다.
