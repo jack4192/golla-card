@@ -10,9 +10,11 @@
 
 > 발표 기간(2026년 11월)에는 AWS에 배포해 운영했고, 지금은 서버를 내렸습니다. 직접 실행하려면 아래 [로컬에서 실행하기](#로컬에서-실행하기)를 따라 주세요.
 
-[![시연 영상 (84초)](docs/media/시연영상_첫화면.png)](docs/media/PayMate_시연영상.mp4)
+시연 영상 (84초, 앱을 쓰는 흐름 10단계)
 
-**[▶ 시연 영상 보기 (84초, mp4)](docs/media/PayMate_시연영상.mp4)** — 앱을 쓰는 흐름을 10단계로 보여 줍니다
+https://github.com/user-attachments/assets/0d5d5af1-1fe9-4cd1-a8fc-996b8ad26f68
+
+영상이 재생되지 않으면 [mp4 파일](docs/media/PayMate_시연영상.mp4)을 내려받아 보세요.
 
 ### 주요 화면
 
